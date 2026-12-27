@@ -1,0 +1,21 @@
+{
+  "version": "0.2.1",
+  "units": 31,
+  "edited_codepoints": 3,
+  "checks": [
+    "Complete JSON, TXT and TEI unit sequence and reading comparison",
+    "Only the documented code points changed in transcription units",
+    "Well-formed TEI XML and unique xml:id values",
+    "CFF parsing, author identity, version and release URL",
+    "Previous archive checksum, preservation of prior review and rights records"
+  ],
+  "scope": "File consistency only. No formal TEI or CFF schema validation, human double collation, specialist endorsement or accuracy measurement.",
+  "format_sha256": {
+    "CITATION.cff": "4de2b07712589011a1e169d442210c220a518ef97c55278f604e1b74f3a671f2",
+    "ERRATA.md": "35bff1a694736ee56f9554d6431504b7c91d813aa755d1ebe539b48140a87b26",
+    "errata.json": "957d797a1cab1304719f418b136ae5531b8709e720e5ebe9f560d08edd24db29",
+    "transcription.json": "39f3cc3f8bf4195d869649673fd5e9f0e277c0b42a5942f83c1ca17ba1d2fafb",
+    "transcription.tei.xml": "314337d00cce53e4c2cafd39da4fb762c1ca15b6fb61f33006464ff1dbd1cdfd",
+    "transcription.txt": "76d59f4288b52290efb8925ec269f27b9546790840d17d98e98047943f61c92e"
+  }
+}

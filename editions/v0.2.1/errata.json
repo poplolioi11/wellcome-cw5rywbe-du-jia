@@ -1,0 +1,72 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24406378",
+  "concept_doi": "10.5281/zenodo.24406370",
+  "base_archive_sha256": "90966fd35df5fef441f507590d68c803f9c121499e9f3130989c054fadb802fa",
+  "editor": "Chu, Chen-Yu",
+  "scope": "This edition records targeted AI review of the cited images with earlier readings visible. The original review logs are historical. No human verification or accuracy assessment is claimed.",
+  "position_convention": "Zero-based Unicode code points in the indicated unit of the preceding edition. End excluded. Image regions give the approximate context in pixels from the upper left as [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 1,
+      "unit": "f01-s-c07",
+      "start": 0,
+      "end": 1,
+      "before": "蠍",
+      "after": "蝎",
+      "decision": "採用",
+      "reason": "此欄兩處同形，虫旁右側為曷，右下收折，未見另加欠旁，依原刻作「蝎」。",
+      "source_image_sha256": "b46b0885441aa341959ebcd08fa39270ed87ce88225ee651375c2b6eaa8e7867",
+      "source_image": "https://iiif.wellcomecollection.org/image/L0020828/full/full/0/default.jpg",
+      "bbox_xyxy": [
+        812,
+        106,
+        854,
+        823
+      ],
+      "base_frame_sha256": "b46b0885441aa341959ebcd08fa39270ed87ce88225ee651375c2b6eaa8e7867"
+    },
+    {
+      "id": "C002",
+      "frame": 1,
+      "unit": "f01-s-c07",
+      "start": 11,
+      "end": 12,
+      "before": "蠍",
+      "after": "蝎",
+      "decision": "採用",
+      "reason": "此欄兩處同形，虫旁右側為曷，右下收折，未見另加欠旁，依原刻作「蝎」。",
+      "source_image_sha256": "b46b0885441aa341959ebcd08fa39270ed87ce88225ee651375c2b6eaa8e7867",
+      "source_image": "https://iiif.wellcomecollection.org/image/L0020828/full/full/0/default.jpg",
+      "bbox_xyxy": [
+        812,
+        106,
+        854,
+        823
+      ],
+      "base_frame_sha256": "b46b0885441aa341959ebcd08fa39270ed87ce88225ee651375c2b6eaa8e7867"
+    },
+    {
+      "id": "C003",
+      "frame": 1,
+      "unit": "f01-s-c08",
+      "start": 24,
+      "end": 25,
+      "before": "蠍",
+      "after": "蝎",
+      "decision": "採用",
+      "reason": "「虎」上字從虫、曷，右側無欠旁，與前欄兩處同形，依原刻作「蝎」。",
+      "source_image_sha256": "b46b0885441aa341959ebcd08fa39270ed87ce88225ee651375c2b6eaa8e7867",
+      "source_image": "https://iiif.wellcomecollection.org/image/L0020828/full/full/0/default.jpg",
+      "bbox_xyxy": [
+        784,
+        106,
+        826,
+        823
+      ],
+      "base_frame_sha256": "b46b0885441aa341959ebcd08fa39270ed87ce88225ee651375c2b6eaa8e7867"
+    }
+  ]
+}
